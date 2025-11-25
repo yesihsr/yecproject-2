@@ -1,0 +1,116 @@
+/* Reset CSS dasar untuk konsistensi di berbagai browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Gaya Badan Halaman (Body Styles) */
+body {
+    font-family: 'Arial', Berlin Sans FB Demi; /* Menggunakan font yang bersih dan mudah dibaca */
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Latar belakang abu-abu muda yang lembut */
+    color: #333; /* Warna teks hitam/abu-abu gelap */
+    padding: 20px;
+}
+
+/* Container utama untuk membatasi lebar konten */
+.container {
+    max-width: 900px; /* Lebar maksimum yang ideal untuk membaca */
+    margin: 40px auto; /* Pusatkan di tengah halaman */
+    background-color: #ffffff; /* Latar belakang konten putih */
+    padding: 30px 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Efek bayangan ringan untuk kedalaman */
+    border-radius: 8px;
+}
+
+/* Gaya untuk semua Heading (H2) */
+h2 {
+    color: #007bff; /* Warna biru cerah/profesional untuk heading */
+    border-bottom: 2px solid #e0e0e0; /* Garis bawah tipis sebagai pemisah */
+    padding-bottom: 5px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+/* Gaya Header Profil */
+.profile-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-header h1 {
+    font-size: 2.5em;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.profile-header .subtitle {
+    color: #666;
+    font-size: 1.1em;
+}
+.main-profile-picture {
+    max-width: 120px; /* Ubah ini untuk ukuran kecil yang Anda inginkan, misalnya 120px */
+    width: 100%;
+    height: 120px; /* Atur tinggi agar sama dengan lebar untuk bentuk lingkaran sempurna */
+    border-radius: 50%; /* Ini yang membuat gambar menjadi bulat */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border: 3px solid #007bff;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover; /* Penting! Memastikan gambar mengisi lingkaran tanpa terdistorsi */
+    object-position: center; /* Memusatkan gambar di dalam lingkaran */
+}
+/* Gaya Daftar (List Styles) */
+ul {
+    list-style: none; /* Hapus bullet point default */
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+/* Menambahkan bullet point kustom (misalnya lingkaran) */
+.contact-details ul li::before, .skills ul li::before {
+    content: '•'; 
+    color: #007bff;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Gaya Timeline untuk Pendidikan */
+.timeline li {
+    border-left: 2px solid #ccc; /* Garis vertikal timeline */
+    padding-left: 15px;
+    margin-left: 5px;
+}
+
+.timeline li:last-child {
+    border-left: none; /* Hapus garis di item terakhir */
+}
+
+.timeline li strong {
+    display: block;
+    color: #007bff;
+    font-weight: 600;
+}
+
+.timeline li p {
+    margin-top: 2px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Gaya paragraf */
+.about-me p {
+    text-align: justify; /* Membuat teks rata kanan-kiri */
+}
